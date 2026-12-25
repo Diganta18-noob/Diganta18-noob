@@ -115,12 +115,12 @@
 ## Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#16](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/16) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
-2. 💪 Opened PR [#16](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/16) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
-3. 🎉 Merged PR [#15](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/15) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
-4. 💪 Opened PR [#15](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/15) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
-5. 🎉 Merged PR [#14](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/14) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
-6. 💪 Opened PR [#14](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/14) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
+1. 💪 Opened PR [#17](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/17) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
+2. 🎉 Merged PR [#16](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/16) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
+3. 💪 Opened PR [#16](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/16) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
+4. 🎉 Merged PR [#15](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/15) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
+5. 💪 Opened PR [#15](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/15) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
+6. 🎉 Merged PR [#14](https://github.com/Diganta18-noob/Thoughts-Whatever/pull/14) in [Diganta18-noob/Thoughts-Whatever](https://github.com/Diganta18-noob/Thoughts-Whatever)
 <!--END_SECTION:activity-->
 
 <sub>⚡ Updated automatically every hour by GitHub Actions.</sub>
